@@ -4,7 +4,7 @@ status: needs review
 tags:
   - llm_decision
 LLM Model: {{model}}
-project: "[[{{project_note}}]]"
+project: 
 ---
 
 # Decision: {{short title}}

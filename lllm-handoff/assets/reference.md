@@ -4,7 +4,7 @@ status: needs review
 tags:
   - llm_reference
 LLM Model: {{model}}
-project: "[[{{project_note}}]]"
+project: 
 verified: false
 ---
 
@@ -20,6 +20,8 @@ Concise summary of the key factual content. Do not reproduce the original text.
 
 ## Key Claims or Data Points
 
+> [!Warning]
+> {Every citation must be verified and there must be a citation for every claim.}
 - 
 - 
 - 

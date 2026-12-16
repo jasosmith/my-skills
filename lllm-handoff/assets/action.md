@@ -4,7 +4,7 @@ status:
 tags:
   - llm_action
 LLM Model: {{model}}
-project: "[[{{project_note}}]]"
+project: 
 ---
 
 # Actions: {{short title or session topic}}

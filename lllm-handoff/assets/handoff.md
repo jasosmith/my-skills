@@ -4,7 +4,7 @@ status: needs review
 tags:
   - llm_summaries
 LLM Model: {{model}}
-project: "[[{{project_note}}]]"
+project:
 ---
 
 # Handoff: {{session topic}} — {{date}}
@@ -19,19 +19,16 @@ One paragraph. What question or problem prompted the conversation? What domain?
 |----------|--------|------|
 |          | active |      |
 
-_→ File each decision as a separate `llm_decision` note in `00.05`_
+
 
 ## Insights
 
-- 
-
-_→ File durable insights as separate `llm_insight` notes in `00.05`_
+Create separate [insight note](insight.md) if applicable.
 
 ## Actions
 
 - [ ] 
 
-_→ File action lists as separate `llm_action` notes in `00.05`, or add directly to relevant project note_
 
 ## References Captured
 
@@ -45,7 +42,7 @@ _→ Anything unverified must be checked before relying on it_
 
 - 
 
-_→ File reusable prompts as `llm_prompt` notes in `00.05`_
+Document reusable prompts using [prompt](prompt.md)
 
 ## Open Questions
 

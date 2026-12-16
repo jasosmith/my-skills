@@ -4,7 +4,7 @@ status: needs review
 tags:
   - llm_insight
 LLM Model: {{model}}
-project: "[[{{project_note}}]]"
+project:
 ---
 
 # Insight: {{short title}}
@@ -30,8 +30,6 @@ Links to related notes, ideas, frameworks, or ongoing projects.
 What does this insight raise that I haven't resolved yet?
 
 ## Domain
-
-_Research / Legal / Zen / Cycling / Personal / Writing / German / Other_
 
 ## Verification Needed?
 
